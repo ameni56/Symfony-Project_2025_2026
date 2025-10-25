@@ -1,0 +1,26 @@
+<table>
+<tr>
+<th>
+Id</th>
+<th>
+Username</th>
+<th>
+Email</th>
+<th>
+Image</th>
+<th>
+Picture</th>
+<tr {% for author in authors %}>
+
+<td>{{author.id}}</td>
+<td>{{author.username}}</td>
+<td>{{author.email}}</td>
+<td><img src="{{asset(author.image)}}"></td>
+<td>{{author.nbBooks}}</td>
+
+
+</tr {% endfor %}>
+</table>
+
+
+

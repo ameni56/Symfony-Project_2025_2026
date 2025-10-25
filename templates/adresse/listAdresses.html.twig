@@ -1,0 +1,17 @@
+<table border="1">
+<tr>
+<th>Id</th>
+<th>Username</th>
+<th>Email</th>
+<th>Picture</th>
+<th>Nbr_books</th>
+</tr>
+<tr {% for addresse in adresses %}>
+
+<td>{{addresse.id}}</td>
+<td>{{addresse.addresseComplete|upper}}</td>
+
+<td><a href="{{path('deleteAdresse',{'id':addresse.id})}}">Delete</a></td>
+
+</tr {% endfor %}>
+</table>

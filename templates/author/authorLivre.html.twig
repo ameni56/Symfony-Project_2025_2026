@@ -1,0 +1,16 @@
+<h1>Le nom de l'auteur est :{{author.username}}</h1>
+
+{% for livre in author.livres %}
+Le nom de livre est :
+{% if author.livres is not empty%}
+
+</ul>
+<li>{{livre.nom}}</li>
+</ul>
+{% else %}
+<p>Aucun livre associé</p>
+{% endif %}
+{% endfor %}
+
+
+

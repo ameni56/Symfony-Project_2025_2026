@@ -1,0 +1,20 @@
+<table border="1">
+<tr>
+<th>Id</th>
+<th>Username</th>
+<th>Email</th>
+<th>Picture</th>
+<th>Nbr_books</th>
+</tr>
+<tr {% for author in authors %}>
+
+<td>{{author.id}}</td>
+<td>{{author.username|upper}}</td>
+<td>{{author.getEmail()}}</td>
+<td>{{author.picture}}</td>
+<td>{{author.nbrBooks}}</td>
+<td><a href="{{path('deleteAuthor',{'id':author.id})}}">Delete</a></td>
+<td><a href="{{path('updateAuthor',{'id':author.id})}}">Update</a></td>
+ <td><a href="{{ path('finddd', {'id': author.id}) }}">Details</a></td>
+</tr {% endfor %}>
+</table>
